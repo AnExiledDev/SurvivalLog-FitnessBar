@@ -24,7 +24,7 @@ Fitness Bar only reads your Fitness and draws it. It never changes anything in t
 
 ## Requirements
 
-- Survival Log 1.1.21671. Built for this version. A game update can break it until the mod is updated.
+- Survival Log 1.2.24510. Built for this version. A game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.20.0 or newer. Fitness Bar does not load without it.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -47,7 +47,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.fitnessbar.cfg`, created th
 
 ## Troubleshooting
 
-Built for Survival Log 1.1.21671 with BepInEx `6.0.0-be.788`.
+Built for Survival Log 1.2.24510 with BepInEx `6.0.0-be.788`.
 
 Check `BepInEx\LogOutput.log` for `===== Fitness Bar 0.1.7 started` and the line after it. With `Enabled` set to `false` it says `off: FitnessBar/Enabled is false`. While Vital Signs shows its Fitness bar it says `off: Vital Signs draws the Fitness bar`. Otherwise it says `drawing the Fitness bar`.
 
