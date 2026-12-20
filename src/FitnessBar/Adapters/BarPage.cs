@@ -19,7 +19,7 @@ internal sealed class BarPage
     private readonly PageWatch _watch = new();
     private readonly ReplySlot _replies = new();
     private readonly ReplySlot _hideReplies = new();
-    private readonly WordsDue _words = new();
+    private readonly WordsDue _words = new(BarTexts.Words.Script);
     private readonly Action<string> _log;
     private string? _script;
     private bool _isOn = true;
@@ -61,7 +61,10 @@ internal sealed class BarPage
         if (!_watch.Wants(fitness != null, now)) return;
 
         var isInstall = turn.Send == PageSend.Install;
-        var words = _words.Take(isInstall, GameLanguage.IsChinese());
+
+        if (isInstall) _words.Forget();
+
+        var words = _words.Take(GameLanguage.IsChinese());
         var javaScript = isInstall ? PageCalls.Install(Script(), fitness, words) : PageCalls.Check(fitness, words);
 
         if (Run(javaScript, now) is { } line) _log(line);

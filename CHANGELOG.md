@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9
+
+- Needs Exiled's Toolkit 0.36.0 or newer. Nothing you see changes.
+
 ## 0.1.8
 
 - Made for Survival Log 1.2.24510. Needs Exiled's Toolkit 0.34.1 or newer.

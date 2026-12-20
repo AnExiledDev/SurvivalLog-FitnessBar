@@ -19,26 +19,3 @@ public static class BarTexts
         ("name", Name), ("about", About), ("weakened", Weakened), ("low", Low), ("fine", Fine), ("raise", Raise)
     });
 }
-
-/// <summary>
-/// Hands the page its words with every install, and with a check only when the game's language or translation changed
-/// since the last send, so the checks every couple of seconds stay small.
-/// </summary>
-public sealed class WordsDue
-{
-    private (bool IsChinese, int Translation)? _sentIn;
-
-    public string Take(bool isInstall, bool isChinese)
-    {
-        var due = (isChinese, Translation.Version);
-
-        if (!isInstall && _sentIn == due) return "";
-
-        _sentIn = due;
-
-        return BarTexts.Words.Script(isChinese);
-    }
-
-    /// <summary>The call that carried them did not leave, so the next one carries them again.</summary>
-    public void Forget() => _sentIn = null;
-}
