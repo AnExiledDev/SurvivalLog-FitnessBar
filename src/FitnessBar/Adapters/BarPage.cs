@@ -19,6 +19,7 @@ internal sealed class BarPage
     private readonly PageWatch _watch = new();
     private readonly ReplySlot _replies = new();
     private readonly ReplySlot _hideReplies = new();
+    private readonly WordsDue _words = new();
     private readonly Action<string> _log;
     private string? _script;
     private bool _isOn = true;
@@ -59,8 +60,9 @@ internal sealed class BarPage
 
         if (!_watch.Wants(fitness != null, now)) return;
 
-        var isChinese = GameLanguage.IsChinese();
-        var javaScript = turn.Send == PageSend.Install ? PageCalls.Install(Script(), fitness, isChinese) : PageCalls.Check(fitness, isChinese);
+        var isInstall = turn.Send == PageSend.Install;
+        var words = _words.Take(isInstall, GameLanguage.IsChinese());
+        var javaScript = isInstall ? PageCalls.Install(Script(), fitness, words) : PageCalls.Check(fitness, words);
 
         if (Run(javaScript, now) is { } line) _log(line);
     }
@@ -73,7 +75,7 @@ internal sealed class BarPage
     {
         _isHideDue = false;
 
-        if (!WebUi.TryRun(PageCalls.Check(null, GameLanguage.IsChinese()), _hideReplies, out var failure) && failure != null)
+        if (!WebUi.TryRun(PageCalls.Check(null, ""), _hideReplies, out var failure) && failure != null)
             _log("taking the Fitness strip off the page failed: " + failure.Message);
     }
 
@@ -81,6 +83,8 @@ internal sealed class BarPage
     private string? Run(string javaScript, double now)
     {
         if (WebUi.TryRun(javaScript, _replies, out var failure)) return null;
+
+        _words.Forget();
 
         return failure == null ? _watch.NotSent(now) : _watch.RunFailed(now, failure.Message);
     }

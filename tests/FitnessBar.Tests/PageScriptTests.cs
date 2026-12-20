@@ -7,7 +7,7 @@ public class PageScriptTests
 {
     private const string LifeRow = "page.rows[3]";
 
-    private static string Reading(int value, int max = 100, bool isChinese = false) => PageCalls.Reading(new Fitness(value, max), isChinese);
+    private static string Reading(int value, int max = 100) => PageCalls.Reading(new Fitness(value, max));
 
     [Fact]
     public void The_strip_sits_on_the_Life_row_and_shows_the_value()
@@ -61,7 +61,7 @@ public class PageScriptTests
 
         page.Apply(Reading(72));
 
-        Assert.Equal(PageAnswer.NoPlayer, page.Apply(PageCalls.Reading(null, false)));
+        Assert.Equal(PageAnswer.NoPlayer, page.Apply(PageCalls.Reading(null)));
         Assert.False(page.Is($"stripOn({LifeRow})"));
         Assert.False(page.Is($"{LifeRow}.classList.contains('slfb-host')"));
     }
@@ -121,7 +121,8 @@ public class PageScriptTests
     {
         var page = PageScript.On();
 
-        page.Apply(Reading(35, isChinese: true));
+        page.Words(isChinese: true);
+        page.Apply(Reading(35));
 
         Assert.Equal("健康", page.Text($"stripOn({LifeRow}).querySelector('.st-title').textContent"));
         Assert.Equal("接近「亚健康」：再降低 6 点就会低于30。", page.Text($"stripOn({LifeRow}).querySelector('.slfb-state').textContent"));

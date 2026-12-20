@@ -1,3 +1,4 @@
+using FitnessBar.Core;
 using Jint;
 
 namespace FitnessBar.Tests;
@@ -16,7 +17,11 @@ internal sealed class PageScript
         _engine.Execute(Resource("FitnessBar.Tests.FakePage.js"));
         _engine.Execute("var page = buildPage(" + pageSpec + ");");
         _engine.Execute(Resource("FitnessBar.fitnessbar.js"));
+        Words(isChinese: false);
     }
+
+    /// <summary>The words as the plugin's calls hand them over; those calls name the CoreUI1 window <c>w</c>.</summary>
+    public void Words(bool isChinese) => _engine.Execute("var w = window;" + BarTexts.Words.Script(isChinese));
 
     /// <summary>The script in a page drawn from a buildPage spec; the page is the global <c>page</c>.</summary>
     public static PageScript On(string pageSpec = "{}") => new(pageSpec);

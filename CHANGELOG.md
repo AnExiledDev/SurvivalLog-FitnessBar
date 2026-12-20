@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8
+
+- Made for Survival Log 1.2.24510. Needs Exiled's Toolkit 0.34.1 or newer.
+- Cleaned up how the mod keeps its text, so it can be translated. Nothing you see changes.
+
 ## 0.1.7
 
 - Small speed up: on the main menu the mod no longer checks the page every two seconds.

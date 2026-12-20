@@ -1,5 +1,6 @@
 // Fitness Bar: a thin Fitness strip under the Life bar on the HUD (the CoreUI1 page), with a hover box that says what
-// Fitness is, what it is now and what that means. The plugin hands it the value every couple of seconds through apply.
+// Fitness is, what it is now and what that means. The plugin hands it the value every couple of seconds through apply,
+// and its words (window.__slfitnessWords, read by name) with the install and whenever the game's language changes.
 // Reads and draws only; nothing the game keeps is changed.
 (function () {
     if (window.__slfitness) return;
@@ -15,25 +16,6 @@
     var LIFE_ICON = '\u2764';
     // CoreUI1 draws the Life bar as the fourth row and gives it its shield icon by that index too.
     var LIFE_INDEX = 3;
-
-    var TEXTS = {
-        en: {
-            name: 'Fitness',
-            about: 'High Fitness lowers your chance of getting sick. Below 30 you become Weakened. Staying Hungry or Fatigued for too long lowers it.',
-            weakened: 'Below 30, so you are Weakened.',
-            low: function (left) { return 'Close to Weakened: lose ' + left + ' more and you drop below 30.'; },
-            fine: function (above) { return above + ' points above 30, where Weakened starts.'; },
-            raise: 'Food that gives Fitness raises it.'
-        },
-        zh: {
-            name: '健康',
-            about: '良好的健康可以降低生病的概率。低于30会陷入「亚健康」。长期「饥饿」或「疲劳」会降低健康。',
-            weakened: '低于30，你处于「亚健康」状态。',
-            low: function (left) { return '接近「亚健康」：再降低 ' + left + ' 点就会低于30。'; },
-            fine: function (above) { return '比「亚健康」的界线30高 ' + above + ' 点。'; },
-            raise: '食用带有健康加成的食物可以提高健康。'
-        }
-    };
 
     // The look of the game's bars (.bar-mask, .progress-text, .status-tooltip), at a strip's height. The Life row
     // gets room below it, so the strip covers nothing; the hover box opens upward from the strip's bottom edge, as the
@@ -152,20 +134,19 @@
     }
 
     function draw(strip, reading) {
-        var say = reading.zh ? TEXTS.zh : TEXTS.en;
         var value = Math.round(reading.value);
         var max = Math.round(reading.max);
         var level = levelOf(value);
         var fill = Math.max(0, Math.min(1, value / max));
 
         setLevel(strip, level);
-        setText(strip, '.slfb-name', '\u271A ' + say.name);
+        setText(strip, '.slfb-name', '\u271A ' + word('name'));
         setText(strip, '.slfb-value', String(value));
-        setText(strip, '.st-title', say.name);
+        setText(strip, '.st-title', word('name'));
         setText(strip, '.st-value', value + '/' + max);
-        setText(strip, '.slfb-about', say.about);
-        setText(strip, '.slfb-state', stateLine(say, level, value));
-        setText(strip, '.slfb-raise', say.raise);
+        setText(strip, '.slfb-about', word('about'));
+        setText(strip, '.slfb-state', stateLine(level, value));
+        setText(strip, '.slfb-raise', word('raise'));
 
         var transform = 'scaleX(' + fill + ')';
         var bar = strip.querySelector('.slfb-fill');
@@ -180,11 +161,18 @@
         return 'ok';
     }
 
-    function stateLine(say, level, value) {
-        if (level === 'weak') return say.weakened;
-        if (level === 'low') return say.low(value - WEAKENED_BELOW + 1);
+    function stateLine(level, value) {
+        if (level === 'weak') return word('weakened');
+        if (level === 'low') return word('low').replace('{0}', value - WEAKENED_BELOW + 1);
 
-        return say.fine(value - WEAKENED_BELOW);
+        return word('fine').replace('{0}', value - WEAKENED_BELOW);
+    }
+
+    // The plugin sends the words before the first apply; a missing one shows as nothing until they arrive.
+    function word(name) {
+        var words = window.__slfitnessWords;
+
+        return words && typeof words[name] === 'string' ? words[name] : '';
     }
 
     function setLevel(strip, level) {
@@ -236,5 +224,5 @@
         }
     }
 
-    window.__slfitness = { apply: apply, levelOf: levelOf, texts: TEXTS };
+    window.__slfitness = { apply: apply, levelOf: levelOf };
 })();
