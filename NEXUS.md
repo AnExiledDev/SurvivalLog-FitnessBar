@@ -1,5 +1,5 @@
 Name: Fitness Bar
-Summary: Shows your hidden Fitness stat on the HUD as a thin bar under the Life bar, turning amber below 40 and red below 30, where you become Weakened. Hover it for a box that says what Fitness does, its exact value, how far you are from Weakened and what raises it. Looks like the game's other bars, in English or Chinese. Needs Exiled's Toolkit.
+Summary: Shows your hidden Fitness stat on the HUD as a thin bar under the Life bar, turning amber below 40 and red below 30, where you become Weakened. Hover it for a box that says what Fitness does, its exact value, how far you are from Weakened and what raises it. Looks like the game's other bars, in six languages. Needs Exiled's Toolkit.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img][/center]
@@ -12,7 +12,7 @@ Your character has a Fitness stat the HUD never shows. High Fitness lowers your 
 [*][b]Warning colors[/b]: the bar is green, turns amber below 40 and turns red below 30, where Weakened starts.[/*]
 [*][b]Hover box[/b]: shows your Fitness and its maximum, what Fitness does, how far you are from Weakened, and what raises it.[/*]
 [*][b]Clicks work as before[/b]: the bar only catches the mouse when you point right at it.[/*]
-[*][b]English or Chinese[/b]: follows the game's language.[/*]
+[*][b]Six languages[/b]: follows the game's language, in English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.[/*]
 [/list]
 Fitness Bar only reads your Fitness and draws it. It never changes the game's data, adds nothing to your save and does not edit game files. You can remove it at any time.
 
@@ -25,7 +25,7 @@ While Vital Signs shows its Fitness bar in the same spot, Fitness Bar stays off.
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24510. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.36.0 or newer. Fitness Bar does not load without it.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -64,7 +64,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-FitnessBa
 [*][b]警示颜色[/b]：正常为绿色，低于40变成琥珀色，低于30（「亚健康」）变成红色。[/*]
 [*][b]悬停提示[/b]：显示健康的当前值和上限、健康的作用、离「亚健康」还有多远，以及如何提高它。[/*]
 [*][b]点击照常[/b]：只有鼠标正好指着健康条时它才会响应，其他地方的点击和原来一样。[/*]
-[*][b]中英文[/b]：跟随游戏语言。[/*]
+[*][b]六种语言[/b]：跟随游戏语言，支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。[/*]
 [/list]
 Fitness Bar 只读取并显示你的健康，从不改动游戏数据，不会往存档里写入任何内容，也不会修改游戏文件。你可以随时移除它。
 
@@ -76,7 +76,7 @@ Vital Signs 在同一位置显示它自己的健康条时，Fitness Bar 保持�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.2.24510。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.36.0 或更新版本。没有它，Fitness Bar 无法加载。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

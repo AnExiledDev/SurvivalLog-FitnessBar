@@ -10,7 +10,7 @@ In Survival Log your character has a Fitness stat that the HUD never shows. High
 - **Warning colors**: the bar is green, turns amber below 40 and turns red below 30, where Weakened starts.
 - **Hover box**: it looks like the game's other tooltips and shows your Fitness and its maximum, what Fitness does, how far you are from Weakened, and what raises it.
 - **Clicks work as before**: the bar only catches the mouse when you point right at it.
-- **English or Chinese**: the bar and hover box are in English, or in Simplified Chinese when the game is set to Chinese.
+- **Six languages**: the bar and hover box follow the game's language: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 - **Survives reloads**: the HUD can reload after a scene change. The mod notices within a couple of seconds and draws the bar again.
 - **Log file**: the mod writes what it did at startup, and whether it found the Life bar, to `BepInEx\fitness-bar.log`.
 
@@ -24,7 +24,7 @@ Fitness Bar only reads your Fitness and draws it. It never changes anything in t
 
 ## Requirements
 
-- Survival Log 1.2.24510. Built for this version. A game update can break it until the mod is updated.
+- Survival Log 1.2.24806. Built for this version. A game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.36.0 or newer. Fitness Bar does not load without it.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -47,7 +47,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.fitnessbar.cfg`, created th
 
 ## Troubleshooting
 
-Built for Survival Log 1.2.24510 with BepInEx `6.0.0-be.788`.
+Built for Survival Log 1.2.24806 with BepInEx `6.0.0-be.788`.
 
 Check `BepInEx\LogOutput.log` for `===== Fitness Bar 0.1.7 started` and the line after it. With `Enabled` set to `false` it says `off: FitnessBar/Enabled is false`. While Vital Signs shows its Fitness bar it says `off: Vital Signs draws the Fitness bar`. Otherwise it says `drawing the Fitness bar`.
 

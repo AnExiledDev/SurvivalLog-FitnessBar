@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "language": "ja-JP",
+  "name": "日本語",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "FitnessBar.BarTexts.Name": {
+      "en": "Fitness",
+      "zh": "健康",
+      "text": "健康"
+    },
+    "FitnessBar.BarTexts.About": {
+      "en": "High Fitness lowers your chance of getting sick. Below 30 you become Weakened. Staying Hungry or Fatigued for too long lowers it.",
+      "zh": "良好的健康可以降低生病的概率。低于30会陷入「亚健康」。长期「饥饿」或「疲劳」会降低健康。",
+      "text": "健康が高いと病気になりにくくなります。30未満になると衰弱します。空腹や疲労の状態が長く続くと下がります。"
+    },
+    "FitnessBar.BarTexts.Weakened": {
+      "en": "Below 30, so you are Weakened.",
+      "zh": "低于30，你处于「亚健康」状态。",
+      "text": "30未満のため、衰弱しています。"
+    },
+    "FitnessBar.BarTexts.Low": {
+      "en": "Close to Weakened: lose {0} more and you drop below 30.",
+      "zh": "接近「亚健康」：再降低 {0} 点就会低于30。",
+      "text": "もうすぐ衰弱：あと{0}減ると30を下回ります。"
+    },
+    "FitnessBar.BarTexts.Fine": {
+      "en": "{0} points above 30, where Weakened starts.",
+      "zh": "比「亚健康」的界线30高 {0} 点。",
+      "text": "衰弱が始まる30より{0}高いです。"
+    },
+    "FitnessBar.BarTexts.Raise": {
+      "en": "Food that gives Fitness raises it.",
+      "zh": "食用带有健康加成的食物可以提高健康。",
+      "text": "健康が増える食べ物で上がります。"
+    },
+    "FitnessBar.about.Name": {
+      "en": "Fitness Bar",
+      "zh": "健康条",
+      "text": "Fitness Bar"
+    },
+    "FitnessBar.about.Description": {
+      "en": "Shows your Fitness, a stat the game hides, as a thin bar under the Life bar. It turns amber below 40 and red below 30, where you become Weakened. Hover it to see what Fitness does.",
+      "zh": "把游戏中隐藏的健康值显示为「生命」条下方的一条细条。低于40时变为琥珀色，低于30（会陷入「亚健康」）时变为红色，鼠标悬停可查看健康的作用。",
+      "text": "ゲームでは見えないステータスの健康を、ライフバーの下に細いバーで表示します。40未満で黄色、衰弱する30未満で赤色になります。マウスを重ねると、健康の働きを確認できます。"
+    },
+    "FitnessBar.config.FitnessBar.Enabled": {
+      "en": "Shows a thin Fitness bar under the Life bar. Hover it to see what Fitness does and what your value means. Turn this off and the mod does nothing. While Vital Signs shows its Fitness bar, this mod stays off so only one bar shows.",
+      "zh": "在「生命」条下方显示一条细的健康条。鼠标悬停可以查看健康的作用和当前数值的含义。关闭后本模组不做任何改动。Vital Signs 显示它自己的健康条时，本模组保持关闭，只显示一条。",
+      "text": "ライフバーの下に細い健康バーを表示します。マウスを重ねると、健康の働きと今の値の意味を確認できます。オフにすると、このMODは何もしません。Vital Signsが健康バーを表示している間は、バーが1つだけになるように、このMODはオフのままになります。"
+    }
+  }
+}

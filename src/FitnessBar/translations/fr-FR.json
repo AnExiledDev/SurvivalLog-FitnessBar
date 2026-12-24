@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "FitnessBar.BarTexts.Name": {
+      "en": "Fitness",
+      "zh": "健康",
+      "text": "Santé"
+    },
+    "FitnessBar.BarTexts.About": {
+      "en": "High Fitness lowers your chance of getting sick. Below 30 you become Weakened. Staying Hungry or Fatigued for too long lowers it.",
+      "zh": "良好的健康可以降低生病的概率。低于30会陷入「亚健康」。长期「饥饿」或「疲劳」会降低健康。",
+      "text": "Une santé élevée réduit le risque de tomber malade. Sous 30, vous devenez Affaibli. Rester Affamé ou Fatigué trop longtemps la fait baisser."
+    },
+    "FitnessBar.BarTexts.Weakened": {
+      "en": "Below 30, so you are Weakened.",
+      "zh": "低于30，你处于「亚健康」状态。",
+      "text": "Sous 30, vous êtes donc Affaibli."
+    },
+    "FitnessBar.BarTexts.Low": {
+      "en": "Close to Weakened: lose {0} more and you drop below 30.",
+      "zh": "接近「亚健康」：再降低 {0} 点就会低于30。",
+      "text": "Proche d'Affaibli : encore {0} de perdu et elle passe sous 30."
+    },
+    "FitnessBar.BarTexts.Fine": {
+      "en": "{0} points above 30, where Weakened starts.",
+      "zh": "比「亚健康」的界线30高 {0} 点。",
+      "text": "{0} au-dessus de 30, le seuil d'Affaibli."
+    },
+    "FitnessBar.BarTexts.Raise": {
+      "en": "Food that gives Fitness raises it.",
+      "zh": "食用带有健康加成的食物可以提高健康。",
+      "text": "La nourriture qui donne de la santé la fait remonter."
+    },
+    "FitnessBar.about.Name": {
+      "en": "Fitness Bar",
+      "zh": "健康条",
+      "text": "Fitness Bar"
+    },
+    "FitnessBar.about.Description": {
+      "en": "Shows your Fitness, a stat the game hides, as a thin bar under the Life bar. It turns amber below 40 and red below 30, where you become Weakened. Hover it to see what Fitness does.",
+      "zh": "把游戏中隐藏的健康值显示为「生命」条下方的一条细条。低于40时变为琥珀色，低于30（会陷入「亚健康」）时变为红色，鼠标悬停可查看健康的作用。",
+      "text": "Affiche votre santé, une statistique que le jeu cache, dans une fine barre sous la barre de vie. Elle devient jaune sous 40 et rouge sous 30, quand vous devenez Affaibli. Survolez-la pour voir à quoi sert la santé."
+    },
+    "FitnessBar.config.FitnessBar.Enabled": {
+      "en": "Shows a thin Fitness bar under the Life bar. Hover it to see what Fitness does and what your value means. Turn this off and the mod does nothing. While Vital Signs shows its Fitness bar, this mod stays off so only one bar shows.",
+      "zh": "在「生命」条下方显示一条细的健康条。鼠标悬停可以查看健康的作用和当前数值的含义。关闭后本模组不做任何改动。Vital Signs 显示它自己的健康条时，本模组保持关闭，只显示一条。",
+      "text": "Affiche une fine barre de santé sous la barre de vie. Survolez-la pour voir à quoi sert la santé et ce que signifie votre valeur. Si vous désactivez ce réglage, le mod ne fait rien. Tant que Vital Signs affiche sa barre de santé, ce mod reste désactivé pour n'en montrer qu'une seule."
+    }
+  }
+}
