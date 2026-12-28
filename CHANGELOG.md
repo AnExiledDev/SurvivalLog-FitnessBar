@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- New look for the hover box, and it opens right away instead of fading in.
+
 ## 0.1.10
 
 - Now in Korean, Japanese, Russian and French too. These are machine translations. They need Exiled's Toolkit 0.47.0 or later.

@@ -8,7 +8,7 @@ In Survival Log your character has a Fitness stat that the HUD never shows. High
 
 - **Fitness under the Life bar**: a thin bar that looks like the game's other bars, with the value on it.
 - **Warning colors**: the bar is green, turns amber below 40 and turns red below 30, where Weakened starts.
-- **Hover box**: it looks like the game's other tooltips and shows your Fitness and its maximum, what Fitness does, how far you are from Weakened, and what raises it.
+- **Hover box**: shows your Fitness and its maximum, what Fitness does, how far you are from Weakened, and what raises it.
 - **Clicks work as before**: the bar only catches the mouse when you point right at it.
 - **Six languages**: the bar and hover box follow the game's language: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 - **Survives reloads**: the HUD can reload after a scene change. The mod notices within a couple of seconds and draws the bar again.
@@ -49,7 +49,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.fitnessbar.cfg`, created th
 
 Built for Survival Log 1.2.24806 with BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Fitness Bar 0.1.10 started` and the line after it. With `Enabled` set to `false` it says `off: FitnessBar/Enabled is false`. While Vital Signs shows its Fitness bar it says `off: Vital Signs draws the Fitness bar`. Otherwise it says `drawing the Fitness bar`.
+Check `BepInEx\LogOutput.log` for `===== Fitness Bar 0.2.0 started` and the line after it. With `Enabled` set to `false` it says `off: FitnessBar/Enabled is false`. While Vital Signs shows its Fitness bar it says `off: Vital Signs draws the Fitness bar`. Otherwise it says `drawing the Fitness bar`.
 
 Once a game has loaded, look for `page script sent to CoreUI1 (install 1): the Fitness strip is under the Life bar`. A line ending `no Life bar on the HUD right now` means the mod could not find the Life bar to put the Fitness bar under.
 

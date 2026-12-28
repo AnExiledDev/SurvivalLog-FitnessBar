@@ -29,14 +29,14 @@
         '.slfb-weak .slfb-fill{background-color:rgba(211,47,47,.7)}',
         '.slfb-text{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 5px;color:#fff;font-weight:bold;font-size:9px;line-height:10px;text-shadow:.7px .7px 1.4px #000,0 0 3.5px rgba(0,0,0,.8)}',
         '.slfb-weak .slfb-text{color:#FFEBEE;text-shadow:0 0 2px rgba(255,0,0,.8)}',
-        // The hover box copies the game's .status-tooltip look under its own class: a mod that hides the game's stat
+        // The hover box has its own class: a mod that hides the game's stat
         // tooltips to draw its own (Stats UI does) hides every .status-tooltip, and this one must stay.
-        '.slfb-tip{position:absolute;right:108%;bottom:0;width:240px;box-sizing:content-box;background-color:rgba(15,15,15,.65);border:1px solid rgba(255,255,255,.1);border-radius:4px;padding:10px 12px;box-shadow:0 4px 12px rgba(0,0,0,.5);color:#fff;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease;pointer-events:none;z-index:200;text-align:left}',
-        '.slfb-tip::after{content:"";position:absolute;bottom:1px;right:-6px;border-width:6px 0 6px 6px;border-style:solid;border-color:transparent transparent transparent rgba(15,15,15,.65)}',
-        '.' + STRIP + ':hover > .slfb-tip{opacity:1;visibility:visible}',
-        '.slfb-state{margin-top:6px;padding-top:5px;border-top:1px solid rgba(255,255,255,.15)}',
-        '.slfb-weak .slfb-state{color:#ff8a80}',
-        '.slfb-low .slfb-state{color:#FFC107}'
+        '.slfb-tip{position:absolute;right:108%;bottom:0;width:240px;box-sizing:content-box;background-color:rgba(23,19,15,.96);border:1px solid rgba(255,255,255,.11);border-radius:8px;padding:10px 12px;color:#f4efe6;visibility:hidden;pointer-events:none;z-index:200;text-align:left}',
+        '.slfb-tip::after{content:"";position:absolute;bottom:1px;right:-6px;border-width:6px 0 6px 6px;border-style:solid;border-color:transparent transparent transparent rgba(23,19,15,.96)}',
+        '.' + STRIP + ':hover > .slfb-tip{visibility:visible}',
+        '.slfb-state{margin-top:6px;padding-top:5px;border-top:1px solid rgba(255,255,255,.11)}',
+        '.slfb-weak .slfb-state{color:#ff8a78}',
+        '.slfb-low .slfb-state{color:#ffb02e}'
     ].join('\n');
 
     function apply(reading) {
