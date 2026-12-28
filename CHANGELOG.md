@@ -3,6 +3,7 @@
 ## 0.2.0
 
 - New look for the hover box, and it opens right away instead of fading in.
+- Made for Survival Log 1.3.25706.
 
 ## 0.1.10
 
