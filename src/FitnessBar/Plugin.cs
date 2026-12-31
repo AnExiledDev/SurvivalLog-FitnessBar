@@ -16,7 +16,7 @@ namespace FitnessBar;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.fitnessbar";
-    private const string Version = "0.2.0";
+    private const string Version = "0.2.1";
     private const string VitalSignsGuid = "com.dev.survivallog.vitalsigns";
 
     public override void Load()
